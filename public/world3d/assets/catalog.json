@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "car",
+      "label": "Voiture",
+      "category": "vehicle",
+      "uri": "assets/car.glb",
+      "bounds": {
+        "min": [
+          -1.0150000000000001,
+          0,
+          -2.19
+        ],
+        "max": [
+          1.0150000000000001,
+          1.575,
+          2.19
+        ]
+      },
+      "bytes": 22512,
+      "units": "m",
+      "up": "Y",
+      "forward": "+Z",
+      "license": "MIT (original Watchtower geometry)"
+    },
+    {
+      "id": "van",
+      "label": "Utilitaire",
+      "category": "vehicle",
+      "uri": "assets/van.glb",
+      "bounds": {
+        "min": [
+          -1.115,
+          0,
+          -2.57
+        ],
+        "max": [
+          1.115,
+          1.9749999999999999,
+          2.3699999999999997
+        ]
+      },
+      "bytes": 19248,
+      "units": "m",
+      "up": "Y",
+      "forward": "+Z",
+      "license": "MIT (original Watchtower geometry)"
+    },
+    {
+      "id": "bus",
+      "label": "Bus urbain",
+      "category": "vehicle",
+      "uri": "assets/bus.glb",
+      "bounds": {
+        "min": [
+          -1.305,
+          0,
+          -5.275
+        ],
+        "max": [
+          1.305,
+          3.2,
+          5.3
+        ]
+      },
+      "bytes": 29044,
+      "units": "m",
+      "up": "Y",
+      "forward": "+Z",
+      "license": "MIT (original Watchtower geometry)"
+    },
+    {
+      "id": "truck",
+      "label": "Camion civil",
+      "category": "vehicle",
+      "uri": "assets/truck.glb",
+      "bounds": {
+        "min": [
+          -1.295,
+          0,
+          -4.3
+        ],
+        "max": [
+          1.295,
+          3.2249999999999996,
+          3.9
+        ]
+      },
+      "bytes": 27124,
+      "units": "m",
+      "up": "Y",
+      "forward": "+Z",
+      "license": "MIT (original Watchtower geometry)"
+    },
+    {
+      "id": "tree",
+      "label": "Arbre feuillu",
+      "category": "vegetation",
+      "uri": "assets/tree.glb",
+      "bounds": {
+        "min": [
+          -1.7,
+          0,
+          -1.7
+        ],
+        "max": [
+          1.7,
+          5.6000000000000005,
+          1.7
+        ]
+      },
+      "bytes": 9584,
+      "units": "m",
+      "up": "Y",
+      "forward": null,
+      "license": "MIT (original Watchtower geometry)"
+    },
+    {
+      "id": "street-light",
+      "label": "Lampadaire",
+      "category": "street",
+      "uri": "assets/street-light.glb",
+      "bounds": {
+        "min": [
+          -0.17,
+          0,
+          -0.07132923872213652
+        ],
+        "max": [
+          0.17,
+          5.6,
+          1.13
+        ]
+      },
+      "bytes": 5968,
+      "units": "m",
+      "up": "Y",
+      "forward": null,
+      "license": "MIT (original Watchtower geometry)"
+    },
+    {
+      "id": "bench",
+      "label": "Banc",
+      "category": "street",
+      "uri": "assets/bench.glb",
+      "bounds": {
+        "min": [
+          -0.825,
+          0,
+          -0.27
+        ],
+        "max": [
+          0.825,
+          1.085,
+          0.24
+        ]
+      },
+      "bytes": 5952,
+      "units": "m",
+      "up": "Y",
+      "forward": null,
+      "license": "MIT (original Watchtower geometry)"
+    },
+    {
+      "id": "traffic-light",
+      "label": "Feu tricolore (statique)",
+      "category": "street",
+      "uri": "assets/traffic-light.glb",
+      "bounds": {
+        "min": [
+          -0.175,
+          0,
+          -0.145
+        ],
+        "max": [
+          0.175,
+          3.7,
+          0.16749999999999998
+        ]
+      },
+      "bytes": 7604,
+      "units": "m",
+      "up": "Y",
+      "forward": null,
+      "license": "MIT (original Watchtower geometry)"
+    },
+    {
+      "id": "bollard",
+      "label": "Borne urbaine",
+      "category": "street",
+      "uri": "assets/bollard.glb",
+      "bounds": {
+        "min": [
+          -0.125,
+          0,
+          -0.1188820645368942
+        ],
+        "max": [
+          0.125,
+          0.94,
+          0.1188820645368942
+        ]
+      },
+      "bytes": 7592,
+      "units": "m",
+      "up": "Y",
+      "forward": null,
+      "license": "MIT (original Watchtower geometry)"
+    }
+  ]
+}

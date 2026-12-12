@@ -43,6 +43,14 @@ est exclu de ce fork.
 
 ---
 
+## World Database 3D — patrimoine local précalculé
+
+**WORLD 3D** dans le dock VUES affiche automatiquement la base 3D locale en
+fonction du zoom. La zone pilote IGN de Frontignan comprend **4 444 bâtiments**
+en 26 tuiles GLB détaillées, une vue simplifiée et 9 objets civils GLB réutilisables.
+Aucune reconstruction géométrique au zoom ; l'ancien bâti OSM reste disponible.
+Voir [World Database 3D — données, fonctionnement, limites et import](world3d/README.md).
+
 ## 🆕 Vues du territoire · épingles · minicarte · bâti 3D rapide
 
 ### 🧭 Vues du territoire (dock **🧠 INTEL** → fenêtre **CONTEXTE**)

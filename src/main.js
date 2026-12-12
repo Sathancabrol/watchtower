@@ -36,6 +36,7 @@ import { initPaywallGate } from './paywallGate.js';
 import { initPosteCommandement } from './posteCommandement.js';
 import { initMinimap } from './minimap.js';
 import { creerBatiRapide } from './batiRapide.js';
+import { initWorld3D } from './world3d/world3d.js';
 import { initHistorique } from './historique.js';
 import { initHudCentral } from './hudCentral.js';
 import { capturerErreurs, initDiagnostic, toutReafficher } from './diagnostic.js';
@@ -531,6 +532,12 @@ async function init() {
       const batiRapide = creerBatiRapide(viewer, { surMessage: (m) => window.__wtToast?.(m) });
       window.__godsEyeView.bati = batiRapide;
       const bati = proteger('bâti 3D', () => initOsmBuildings3D(viewer, { bati: batiRapide }));
+      // Base 3D pré-calculée, indépendante du pipeline OSM historique.
+      // Priorité à Google photoréaliste ou au bâti OSM manuel : pas de doublons.
+      const world3d = proteger('base 3D locale', () => initWorld3D(viewer, {
+        isSuppressed: () => !viewer.scene.globe.show || Boolean(batiRapide.statistiques().courante),
+      }));
+      window.__godsEyeView.world3d = world3d;
       // 🕰 MODE HISTORIQUE : les mêmes bâtiments 3D, mais datés — le curseur
       // d'année ne laisse debout que ceux qui existaient déjà. Gratuit :
       // les dates viennent d'OpenStreetMap (start_date), déjà dans les tags.
@@ -645,6 +652,7 @@ async function init() {
           { id: 'moi', icone: '📍', libelle: 'MOI', titre: '📍 MA LOCALISATION — ME LOCALISER', element: elDe(autour), cote: 'droite', groupe: 'nav', surOuverture: autour?.focus },
           { id: 'filtres', icone: '🎨', libelle: 'FILTRES', titre: 'FILTRES DE VUE', element: elDe(filtres), cote: 'droite', groupe: 'vues' },
           { id: 'bati', icone: '🏙', libelle: 'BÂTI 3D', titre: 'BÂTIMENTS 3D (OSM, GRATUIT, RAPIDE)', element: elDe(bati), cote: 'gauche', groupe: 'vues' },
+          { id: 'world3d', icone: '🗺', libelle: 'WORLD 3D', titre: 'WORLD DATABASE 3D — GÉOMÉTRIES LOCALES PRÉCALCULÉES', element: elDe(world3d), cote: 'gauche', groupe: 'vues' },
           { id: 'chantier', icone: '🏗', libelle: 'CHANTIER', titre: 'HUB CHANTIER — CONDUITE DE TRAVAUX', element: elDe(chantier), cote: 'gauche', groupe: 'donnees' },
           { id: 'vol', icone: '✈', libelle: 'VOL', titre: 'MODE PILOTAGE — DRONE / AVION (ZQSD + JOYSTICK)', element: elDe(vol), cote: 'droite', groupe: 'modes' },
           { id: 'lieux', icone: '🧭', libelle: 'LIEUX', titre: '🧭 LIEUX — RECHERCHE + MES LIEUX', element: elDe(poste, 'panneaux', 'lieux'), cote: 'gauche', groupe: 'nav' },

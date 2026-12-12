@@ -130,3 +130,7 @@ Douglas-Peucker simplification, 6-decimal rounding).
 ## In-app attribution
 
 The required Google Maps / Cesium credit renders on the on-globe credit line (`#cesium-credits`, bottom-left) and must stay visible — including in clean-view and recording modes (the whole line, logo + "Google Maps" + the "Data attribution" link, stays on screen; only the GEV panels/HUD fade). The layer-specific credits (adsb.lol, TeleGeography, OSM datacenters/dams/roads, NASA FIRMS, CelesTrak, USGS, City of Austin, GBFS, Radio Browser, OpenSky, AISStream) are registered into the expandable **"Data attribution"** popover on that credit line via `viewer.creditDisplay.addStaticCredit(new Cesium.Credit(html, /* showOnScreen */ false))` — see `src/data/dataCredits.js`. When you add a new data source, add its license and attribution to this file **and** append an entry to `DATA_CREDITS` in `src/data/dataCredits.js` so it surfaces in the app.
+
+## World Database 3D (bundled, offline)
+
+© IGN — [BD TOPO®](https://www.data.gouv.fr/datasets/bd-topo-r), Licence Ouverte 2.0. Extrait Frontignan acquis le 12/12/2026, modifié en volumes extrudés 3D Tiles ; attribution enregistrée lorsque la base est chargée. Les modèles urbains civils originaux World3D sont distincts des modèles tiers. Provenance, bbox, limites, commande et licence : [world3d/README.md](world3d/README.md). Ce jeu statique ne consomme pas de flux en temps réel.

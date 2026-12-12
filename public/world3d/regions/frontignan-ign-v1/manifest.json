@@ -1,0 +1,30 @@
+{
+  "id": "frontignan-ign-v1",
+  "label": "Frontignan · IGN",
+  "tileset": "regions/frontignan-ign-v1/tileset.json",
+  "bbox": [
+    3.746,
+    43.441,
+    3.763,
+    43.453
+  ],
+  "actualBounds": [
+    3.74544031,
+    43.44067801,
+    3.76280303,
+    43.45331625
+  ],
+  "buildings": 4444,
+  "overviewBuildings": 884,
+  "tiles": 26,
+  "estimatedHeight": 27,
+  "estimatedGround": 15,
+  "skipped": 0,
+  "source": "IGN BD TOPO / Géoplateforme",
+  "sourceUrl": "https://www.data.gouv.fr/datasets/bd-topo-r",
+  "license": "Licence Ouverte / Open Licence 2.0",
+  "acquiredAt": "2026-12-12",
+  "datum": "WGS84 ellipsoidal; IGN orthometric ground + EGM96 approximate correction",
+  "geometricDetail": "LOD 0 major buildings; LOD 1 flat-roof extrusions, not surveyed façades",
+  "generatedAt": "2026-12-12T00:31:07.810Z"
+}
